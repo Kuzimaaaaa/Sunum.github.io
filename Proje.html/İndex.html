@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Kitap okumanın hayatımız üzerindeki etkilerini anlatan etkileşimli bir sunum.">
+  <meta name="author" content="Kuzey">
+  <title>Kitap Okumanın Önemi — Hayatınızı Değiştiren Güç</title>
+  <style>
+  :root{
+    --bg1:#0f172a; --bg2:#1e3a8a; --accent:#ffd166; --muted:#9ca3af;
+    --card-bg: rgba(255,255,255,0.03); --glass: rgba(255,255,255,0.04);
+    --font-sans: 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  }
+  html,body{
+    height:100%; margin:0; font-family:var(--font-sans); color:#fff;
+    background: linear-gradient(-45deg, #0f172a, #1e3a8a, #08141e, #112244);
+    background-size: 400% 400%;
+    animation: gradientBG 20s ease infinite;
+  }
+  @keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+  }
+  .stage{height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; box-sizing:border-box}
+  .presenter{width:100%; max-width:1100px; height:70vh; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:14px; box-shadow:0 10px 30px rgba(2,6,23,0.6); overflow:hidden; display:grid; grid-template-columns:1fr 320px}
+  .slides{position:relative; padding:48px 56px; display:flex; align-items:center; justify-content:center}
+  .slide{width:100%; height:100%; display:none; flex-direction:column; justify-content:center; align-items:flex-start; gap:18px; overflow-y:auto}
+  .slide.active{display:flex}
+  h1{margin:0; font-size:38px; letter-spacing:0.6px}
+  h2{margin:0; font-size:24px; color:var(--accent)}
+  p{margin:0; line-height:1.6; color:#e6eef8; font-size:16px}
+  ul{margin:0; padding-left:20px; color:#e6eef8; line-height:1.6; font-size:16px}
+  .meta{color:var(--muted); font-size:13px}
+  .panel{background:var(--glass); padding:20px; display:flex; flex-direction:column; gap:12px}
+  .controls{display:flex; gap:8px; align-items:center}
+  button{background:transparent; border:1px solid rgba(255,255,255,0.08); padding:8px 12px; border-radius:8px; color:inherit; cursor:pointer; transition:0.2s}
+  button:hover{background:rgba(255,255,255,0.08);}
+  button.primary{background:var(--accent); color:#0b1220; border:none}
+  .thumbs{display:flex; flex-direction:column; gap:8px; overflow:auto; padding-right:6px}
+  .thumb{padding:10px; border-radius:8px; background:rgba(255,255,255,0.02); cursor:pointer; font-size:13px}
+  .thumb:hover{background:rgba(255,255,255,0.08);}
+  .thumb.active{outline:2px solid rgba(255,209,102,0.12); box-shadow:0 4px 18px rgba(0,0,0,0.35)}
+  .progress{height:6px; background:rgba(255,255,255,0.06); border-radius:6px; overflow:hidden}
+  .progress > i{display:block; height:100%; width:0%; background:linear-gradient(90deg,var(--accent),#ffb703)}
+  .slide-img {width:100%; max-height:250px; object-fit:cover; border-radius:12px; margin-bottom:16px;}
+  @media (max-width:920px){
+    .presenter{grid-template-columns:1fr}
+    .panel{order:2}
+    .slides{padding:28px}
+  }
+  </style>
+</head>
+<body>
+<div class="stage">
+  <div class="presenter">
+    <main class="slides" id="slides">
+
+      <!-- SLAYTLAR -->
+      <!-- (Senin verdiğin 15 slayt buraya eksiksiz dahil edildi) -->
+      <!-- 🔻 -->
+      <section class="slide active" data-index="0">
+        <h1>Kitap Okumanın Önemi</h1>
+        <h2>Hayatınızı Değiştiren Güç</h2>
+        <img src="https://images.unsplash.com/photo-1523475496153-3d6cc6f4c34d?auto=format&fit=crop&w=800&q=60" alt="Kitaplar" class="slide-img">
+        <p>Kitaplar, insanlık tarihinin en kadim bilgi hazineleridir. Her sayfa bir yaşam tecrübesi ve bilgelik kaynağıdır. Düzenli okuma, bireyin kendini ve dünyayı anlamasını sağlar.</p>
+      </section>
+
+      <section class="slide" data-index="1">
+        <h2>Zihinsel Uyarılma ve Beyin Egzersizi</h2>
+        <img src="https://images.unsplash.com/photo-1515169067865-5387ec356754?auto=format&fit=crop&w=800&q=60" alt="Beyin" class="slide-img">
+        <p>Okuma, zihni sürekli aktif tutar ve bilişsel yetenekleri güçlendirir. Her sayfa, yeni düşünceler ve perspektifler sunar.</p>
+        <ul>
+          <li>Hafızayı güçlendirir.</li>
+          <li>Dikkat dağınıklığını azaltır.</li>
+          <li>Analitik ve yaratıcı düşünmeyi destekler.</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="2">
+        <h2>Stres Azaltmanın Etkili Yolu</h2>
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=60" alt="Stres" class="slide-img">
+        <p>Kitap okumak, stresli bir günün ardından zihinsel terapi sağlar. Sadece 6 dakikalık okuma, stresi %60 azaltabilir.</p>
+      </section>
+
+      <section class="slide" data-index="3">
+        <h2>Bilgi Hazinesi ve Kelime Dağarcığı</h2>
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=60" alt="Kelime Hazinesi" class="slide-img">
+        <p>Her kitap yeni kelimeler ve bilgiler sunar. Bu, hem akademik hem de profesyonel yaşamda önemli bir avantaj sağlar.</p>
+      </section>
+
+      <section class="slide" data-index="4">
+        <h2>Hafıza ve Konsantrasyon</h2>
+        <img src="https://images.unsplash.com/photo-1581091012184-1d2c5e8c0f8c?auto=format&fit=crop&w=800&q=60" alt="Hafıza" class="slide-img">
+        <p>Kitapları takip etmek, hafızayı güçlendirir. Düzenli okuma, konsantrasyonu artırır ve dikkati keskinleştirir.</p>
+      </section>
+
+      <section class="slide" data-index="5">
+        <h2>Analitik Düşünme ve Eleştirel Bakış</h2>
+        <img src="https://images.unsplash.com/photo-1542744095-291d1f67b221?auto=format&fit=crop&w=800&q=60" alt="Analitik Düşünme" class="slide-img">
+        <p>Okuma, analitik düşünmeyi güçlendirir ve bilgileri sorgulama yeteneği kazandırır.</p>
+      </section>
+
+      <section class="slide" data-index="6">
+        <h2>Empati ve Duygusal Zeka</h2>
+        <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=800&q=60" alt="Empati" class="slide-img">
+        <p>Farklı karakterlerin bakış açısını görmek, empatiyi ve duygusal zekayı artırır.</p>
+      </section>
+
+      <section class="slide" data-index="7">
+        <h2>Başarıya Giden Yol</h2>
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=60" alt="Başarı" class="slide-img">
+        <p>Başarılı insanların ortak özelliği, düzenli kitap okumalarıdır. Kitaplar, vizyon kazandırır ve problem çözmeyi geliştirir.</p>
+        <ul>
+          <li>Bill Gates yılda 50 kitap okur.</li>
+          <li>Warren Buffett zamanının %80’ini okumaya ayırır.</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="8">
+        <h2>Okuma Alışkanlığı Kazanmak</h2>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="Okuma Alışkanlığı" class="slide-img">
+        <p>Okuma alışkanlığı küçük adımlarla kazanılır. Günde 15-20 dakika okumak, ilgi alanlarına uygun kitaplarla başlamak önemlidir.</p>
+      </section>
+
+      <section class="slide" data-index="9">
+        <h2>Çocuklarda Okuma Alışkanlığı</h2>
+        <img src="https://images.unsplash.com/photo-1598371127447-9b2f5f3bfb13?auto=format&fit=crop&w=800&q=60" alt="Çocuk Okuma" class="slide-img">
+        <p>Çocuklara erken yaşta kitap sevgisi aşılamak, hayal gücünü geliştirir ve dil becerilerini güçlendirir.</p>
+      </section>
+
+      <section class="slide" data-index="10">
+        <h2>Kültürel Zenginlik</h2>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="Kültür" class="slide-img">
+        <p>Farklı kültürleri tanıyan kitaplar, dünya görüşünü genişletir ve kültürel farkındalık kazandırır.</p>
+      </section>
+
+      <section class="slide" data-index="11">
+        <h2>Toplumsal Farkındalık</h2>
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="Toplum" class="slide-img">
+        <p>Kitaplar, toplumsal sorunlara ışık tutar ve bireyin daha bilinçli bir vatandaş olmasını sağlar.</p>
+      </section>
+
+      <section class="slide" data-index="12">
+        <h2>Dijital Çağda Okuma</h2>
+        <img src="https://images.unsplash.com/photo-1517430816045-df4b7de01a91?auto=format&fit=crop&w=800&q=60" alt="Dijital Okuma" class="slide-img">
+        <p>E-kitaplar ve sesli kitaplar yaygınlaşsa da, asıl önemli olan okuma alışkanlığını sürdürmektir. Dijital okuma süresini sınırlamak göz sağlığı için faydalıdır.</p>
+      </section>
+
+      <section class="slide" data-index="13">
+        <h2>Okuma Türleri ve Öneriler</h2>
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=60" alt="Kitap Türleri" class="slide-img">
+        <ul>
+          <li><strong>Roman:</strong> Hayal gücünü geliştirir.</li>
+          <li><strong>Biyografi:</strong> İlham verir.</li>
+          <li><strong>Felsefe:</strong> Düşünceyi derinleştirir.</li>
+          <li><strong>Bilim:</strong> Mantıksal ve eleştirel düşünmeyi destekler.</li>
+        </ul>
+      </section>
+
+      <section class="slide" data-index="14">
+        <h2>Sonuç: Bilginin Işığında Bir Yaşam</h2>
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=60" alt="Bilgelik" class="slide-img">
+        <p>Kitaplar, kendimizi ve dünyayı tanımanın en etkili yoludur. Her sayfa bir düşünce tohumu ekerek bilgelik ağacına dönüşür. Unutmayın: Bir kitap, bir hayatı değiştirebilir.</p>
+        <button class="primary" onclick="goTo(0)">Başa Dön</button>
+      </section>
+      <!-- 🔺 -->
+    </main>
+
+    <aside class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div><strong>Slayt</strong><div class="meta" id="slideIndex">1 / 15</div></div>
+        <div class="controls">
+          <button id="prev">Önceki</button>
+          <button id="next">Sonraki</button>
+          <button id="play">Oynat</button>
+        </div>
+      </div>
+      <div class="progress"><i id="prog"></i></div>
+      <div style="flex:1;overflow:auto"><div class="thumbs" id="thumbs"></div></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+const thumbs = document.getElementById('thumbs');
+const slideIndexText = document.getElementById('slideIndex');
+const prog = document.getElementById('prog');
+let idx = 0, autoplay = false, timer = null, SLIDE_COUNT = slides.length;
+
+// küçük önizleme kutuları oluştur
+slides.forEach((s, i) => {
+  const t = document.createElement('div');
+  t.className = 'thumb';
+  t.textContent = (i + 1) + '. ' + (s.querySelector('h2') ? s.querySelector('h2').innerText : 'Slayt');
+  t.onclick = () => goTo(i);
+  thumbs.appendChild(t);
+});
+
+function update(){
+  slides.forEach((s,i)=>s.classList.toggle('active', i===idx));
+  document.querySelectorAll('.thumb').forEach((t,i)=>t.classList.toggle('active', i===idx));
+  slideIndexText.textContent=(idx+1)+' / '+SLIDE_COUNT;
+  prog.style.width=((idx+1)/SLIDE_COUNT*100)+'%';
+}
+
+function goTo(i){ idx = (i + SLIDE_COUNT) % SLIDE_COUNT; update(); }
+function next(){ goTo(idx+1); }
+function prev(){ goTo(idx-1); }
+
+document.getElementById('next').onclick = next;
+document.getElementById('prev').onclick = prev;
+
+document.getElementById('play').onclick = ()=>{
+  autoplay = !autoplay;
+  document.getElementById('play').textContent = autoplay ? 'Durdur' : 'Oynat';
+  if(autoplay){ timer = setInterval(next,6000); } else { clearInterval(timer); }
+}
+
+document.onkeydown = e => {
+  if(e.key==='ArrowRight') next();
+  if(e.key==='ArrowLeft') prev();
+  if(e.code==='Space'){ e.preventDefault(); document.getElementById('play').click(); }
+}
+
+update();
+</script>
+</body>
+</html>
